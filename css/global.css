@@ -182,21 +182,9 @@ body {
     transform: translateY(-6px);
 }
 
-.card-icon {
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
-    background: rgba(76, 159, 254, 0.1);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 1.25rem;
-    color: var(--primary-accent);
-}
-
-.card-icon img {
-    max-width: 24px;
-    max-height: 24px;
+.card img {
+    width: 200px;
+    height: 200px;
 }
 
 .card-title {
